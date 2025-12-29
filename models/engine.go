@@ -26,7 +26,7 @@ func ValidateEngineRequest(EngineReq EngineRequest) error {
 	if err := validateCarRange(EngineReq.CarRange); err != nil {
 		return err
 	}
-	if err := validateNoOfCyclinders(EngineReq.NoOfCyckinders); err != nil {
+	if err := validateNoOfCyckinders(EngineReq.NoOfCyckinders); err != nil {
 		return err
 	}
 	return nil
@@ -45,7 +45,7 @@ func validateCarRange(carRange int) error {
 	return nil
 }
 
-func validateNoOfCyclinders(noOfCyclinders int) error {
+func validateNoOfCyckinders(noOfCyclinders int) error {
 	if noOfCyclinders <= 0 {
 		return errors.New("nums of cycklinders must be more than zero")
 	}
